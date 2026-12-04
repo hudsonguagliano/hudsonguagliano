@@ -15,18 +15,17 @@ A phone-first stats site for my Monday-night rec league. The league's official s
 ### 💍 [Hudson & Paola Wedding Website](https://github.com/hudsonguagliano/Hudson-Paola-Wedding-Website)
 **Live:** [hudson-paola-wedding-website.vercel.app](https://hudson-paola-wedding-website.vercel.app)
 Our wedding site, with a timeline, travel and hotel info, and a working **RSVP form**.
-- Guests can submit an RSVP but can never read
-<!--
-**hudsonguagliano/hudsonguagliano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Guests can submit an RSVP but can never read anyone else's (**insert-only** database security)
+- **Email notification** for every RSVP, via a Supabase Edge Function and Resend
+- Bot protection, and no guest data ever stored in the code
 
-Here are some ideas to get you started:
+## 🛠️ Tools I use
+Claude Code · GitHub · Vercel · Supabase · HTML, CSS & JavaScript · Node test runner
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📝 How I work
+I write a plain-English spec first, build in small pull requests, check every change on my phone before it goes live, and keep a written log of what I learned. Read my 4-week build retrospective [here](https://github.com/hudsonguagliano/Wilson-Park-Basketball-Stats/blob/main/week-4.md).
+
+## 📫 Get in touch
+Open to roles at sports companies, and to helping teams spot and solve problems with AI tools.
+
+[LinkedIn](https://www.linkedin.com/in/hudson-guagliano-9892651b1/) · [Email](mailto:hudsonguagliano123@gmail.com)
